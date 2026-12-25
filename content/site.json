@@ -1,0 +1,12 @@
+{
+  "intro": "Du nettoyage de l’habitacle à la protection céramique, Lustre Auto prend soin de votre véhicule, à l’intérieur comme à l’extérieur.",
+  "prestations": [
+    {"nom":"Nettoyage intérieur","description":"Pour retrouver un habitacle propre, des sièges aux surfaces que vous touchez chaque jour."},
+    {"nom":"Nettoyage extérieur","description":"Un nettoyage de la carrosserie pour débarrasser votre véhicule des salissures du quotidien."},
+    {"nom":"Polissage","description":"Pour atténuer les micro-rayures superficielles et redonner de la profondeur aux reflets de la peinture."},
+    {"nom":"Cire hydrophobe","description":"Une finition qui favorise le ruissellement de l’eau sur la carrosserie."},
+    {"nom":"Traitement céramique","description":"Une protection de surface pour faciliter l’entretien de la carrosserie et préserver son éclat."}
+  ],
+  "vehicule":"Renault Kangoo",
+  "intervention":"Nettoyage complet de l’intérieur et de l’extérieur."
+}
